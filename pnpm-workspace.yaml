@@ -1,0 +1,9 @@
+allowBuilds:
+  esbuild: true
+  msw: false
+  sharp: false
+  unrs-resolver: false
+
+minimumReleaseAgeExclude:
+  - globals@17.15.0
+  - lucide-react@1.85.0

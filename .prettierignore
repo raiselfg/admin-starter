@@ -1,0 +1,9 @@
+node_modules
+.tanstack
+dist
+build
+pnpm-lock.yaml
+.agents
+.env
+src/routeTree.gen.ts
+*.tsbuildinfo

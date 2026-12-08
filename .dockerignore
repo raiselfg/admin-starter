@@ -1,0 +1,14 @@
+.git
+.gitignore
+.agents
+node_modules
+.pnpm-store
+dist
+build
+.tanstack
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
